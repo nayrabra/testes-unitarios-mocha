@@ -1,0 +1,176 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 5,
+    "passes": 5,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-05-11T00:46:32.891Z",
+    "end": "2026-05-11T00:46:32.894Z",
+    "duration": 3,
+    "testsRegistered": 5,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "0a6686e0-d753-48ec-918f-932792fe3081",
+      "title": "",
+      "fullFile": "/Users/nayrabraga/Desktop/QA-automation/testes-unitarios-pos/aula06/test/arrayDeLivros.test.js",
+      "file": "/test/arrayDeLivros.test.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+          "title": "Testando Funções de Gestão de Livros",
+          "fullFile": "/Users/nayrabraga/Desktop/QA-automation/testes-unitarios-pos/aula06/test/arrayDeLivros.test.js",
+          "file": "/test/arrayDeLivros.test.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve retornar o título correto ao buscar por um ID existente",
+              "fullTitle": "Testando Funções de Gestão de Livros Deve retornar o título correto ao buscar por um ID existente",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Arrange\nconst idParaBuscar = 3;\nconst tituloEsperado = 'O Pequeno Príncipe';\n//Act\nconst resultadoObtido = buscarTituloDoLivroPorID(idParaBuscar);\n//Assert\nassert.equal(resultadoObtido, tituloEsperado)",
+              "err": {},
+              "uuid": "9b04d5a5-26a5-466d-a943-17515b9d831c",
+              "parentUUID": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve retornar mensagem de erro ao buscar ID inexistente",
+              "fullTitle": "Testando Funções de Gestão de Livros Deve retornar mensagem de erro ao buscar ID inexistente",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Act\nconst retornoDaFuncao = buscarTituloDoLivroPorID(6);\n// Assert\nassert.equal(retornoDaFuncao, 'ID não encontrado.');",
+              "err": {},
+              "uuid": "bf1df5fc-c18f-4a6f-9bdb-12cca960d9e5",
+              "parentUUID": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que um erro será retornado quando o ID não é informado",
+              "fullTitle": "Testando Funções de Gestão de Livros Validar que um erro será retornado quando o ID não é informado",
+              "timedOut": false,
+              "duration": 1,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Act & Assert\nassert.throws(\n    function (){ buscarTituloDoLivroPorID() },\n    { \n        message: 'O ID precisa ser informado e maior que zero.'\n    }\n);",
+              "err": {},
+              "uuid": "2dda6228-386d-4d52-ac2a-4e7866c86a67",
+              "parentUUID": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que um erro será retornado quando o ID for nulo",
+              "fullTitle": "Testando Funções de Gestão de Livros Validar que um erro será retornado quando o ID for nulo",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Act & Assert\nassert.throws(\n    function (){ buscarTituloDoLivroPorID(null) },\n    { \n        message: 'O ID precisa ser informado e maior que zero.'\n    }\n);",
+              "err": {},
+              "uuid": "0f8f128a-97f0-4cc7-8517-4e22ae3a2fe6",
+              "parentUUID": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que ao informar ID igual a 0 um erro será retornado",
+              "fullTitle": "Testando Funções de Gestão de Livros Validar que ao informar ID igual a 0 um erro será retornado",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Act & Assert\nassert.throws(\n    function (){ buscarTituloDoLivroPorID(0) },\n    { \n        message: 'O ID precisa ser informado e maior que zero.'\n    }\n);",
+              "err": {},
+              "uuid": "af068e35-4e69-4f5a-9e14-a827666c4911",
+              "parentUUID": "f6dfb6af-5a25-43f5-9087-f8ad885ac625",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "9b04d5a5-26a5-466d-a943-17515b9d831c",
+            "bf1df5fc-c18f-4a6f-9bdb-12cca960d9e5",
+            "2dda6228-386d-4d52-ac2a-4e7866c86a67",
+            "0f8f128a-97f0-4cc7-8517-4e22ae3a2fe6",
+            "af068e35-4e69-4f5a-9e14-a827666c4911"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.5"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}
